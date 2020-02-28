@@ -1,9 +1,12 @@
 Use the template below, only the name is required. If you are interested in creating the story for your character's quest, feel free to add to the background.
 
-Click https://harrypotter.fandom.com/wiki/Category:Wizard_families[here] for a list of names from the series.
+Visit the url below for a list of names from the series.
+
+https://harrypotter.fandom.com/wiki/Category:Wizard_families 
+
 
 *Current NPC:
-*Proposed Name:
+*Proposed:
 House:
 Ethnicity:
 Description\Background:
